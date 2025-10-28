@@ -1,0 +1,11 @@
+{
+    "Name": "Speedometer 60km/h (broken)",
+    "Description": "Broken Speedo.. what's up with that?",
+    "Amount": 20,
+    "Price": 500,
+    "AssetBundleName": "speedobroken60",
+    "PrefabPath": "Assets/Prefabs/AnalogSpeedoBroken60.prefab",
+    "IconStandardPath": "Assets/Texture2D/standardBroken60.png",
+    "IconDroppedPath": "Assets/Texture2D/droppedBroken60.png",
+	"ShelfPrefabPath": "Assets/Prefabs/AnalogSpeedoBroken60_ShelfItem.prefab"
+}

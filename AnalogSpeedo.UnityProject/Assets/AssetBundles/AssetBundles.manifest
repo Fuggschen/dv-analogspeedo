@@ -1,0 +1,16 @@
+ManifestFileVersion: 0
+CRC: 2804514689
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: speedo120
+      Dependencies: {}
+    Info_1:
+      Name: speedo60
+      Dependencies: {}
+    Info_2:
+      Name: speedobroken60
+      Dependencies: {}
+    Info_3:
+      Name: speedobroken120
+      Dependencies: {}

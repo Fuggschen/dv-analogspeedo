@@ -1,0 +1,47 @@
+ManifestFileVersion: 0
+CRC: 1509372159
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 96d497c31629dd2716db6f7dde6d4c7e
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: d1e144e183c3b34351753f69a80a38ab
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 1368475075, guid: bbf572c21e34ddf4b945720b96fdafd0, type: 3}
+- Class: 114
+  Script: {fileID: -1855771171, guid: aeb1a2d31d56da44bbbc1335145052fc, type: 3}
+- Class: 114
+  Script: {fileID: -276176858, guid: aeb1a2d31d56da44bbbc1335145052fc, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Texture2D/droppedBroken120.png
+- Assets/Texture2D/standardBroken120.png
+- Assets/Prefabs/AnalogSpeedoBroken120_Gadget.prefab
+- Assets/Prefabs/AnalogSpeedoBroken120.prefab
+- Assets/Prefabs/AnalogSpeedoBroken120_Shelfitem.prefab
+Dependencies: []

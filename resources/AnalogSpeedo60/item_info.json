@@ -1,0 +1,11 @@
+{
+    "Name": "Speedometer 60km/h",
+    "Description": "Analog Speedo for up to 60km/h",
+    "Amount": 20,
+    "Price": 3000,
+    "AssetBundleName": "speedo60",
+    "PrefabPath": "Assets/Prefabs/AnalogSpeedo60.prefab",
+    "IconStandardPath": "Assets/Texture2D/standard60.png",
+    "IconDroppedPath": "Assets/Texture2D/dropped60.png",
+	"ShelfPrefabPath": "Assets/Prefabs/AnalogSpeedo60_ShelfItem.prefab"
+}
