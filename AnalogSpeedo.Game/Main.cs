@@ -42,7 +42,6 @@ namespace AnalogSpeedo.Game
                         }
                     }
                 );
-                Log("Gadget component registered: GadgetAnalogSpeedometerProxy -> GadgetAnalogSpeedometer");
             }
             catch (System.Exception ex)
             {
@@ -129,8 +128,6 @@ namespace AnalogSpeedo.Game
                 {
                     replacement.overrotationMultiplier = (float)overrotationMultiplierField.GetValue(proxy);
                 }
-
-                Log("Speedometer proxy fields copied successfully");
             }
             catch (System.Exception ex)
             {
@@ -180,8 +177,6 @@ namespace AnalogSpeedo.Game
 
                 // Copy texture name for texture-only replacement
                 replacement.glassTextureName = __instance.glassTextureName;
-
-                Main.Log($"Replaced GadgetAnalogSpeedometerTextureProxy with GadgetAnalogSpeedometerTexture on {__instance.gameObject.name}");
 
                 // Destroy the proxy component
                 Object.Destroy(__instance);

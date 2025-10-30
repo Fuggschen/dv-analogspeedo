@@ -91,8 +91,6 @@ namespace AnalogSpeedo.Game
             {
                 ApplyTextureToMaterial(glassMaterial, glassTextureName, "Glass");
             }
-
-            Main.Log($"Successfully applied materials and textures to {gameObject.name}");
         }
 
         private Material? FindMaterial(string materialName)
@@ -102,12 +100,8 @@ namespace AnalogSpeedo.Game
 
             if (material == null)
             {
-                Main.Error($"Material '{materialName}' not found on {gameObject.name}! " +
-                          $"Available materials (first 20): {string.Join(", ", allMaterials.Select(m => m.name).Take(20))}");
                 return null;
             }
-
-            Main.Log($"Found material '{materialName}'");
             return material;
         }
 
@@ -133,7 +127,6 @@ namespace AnalogSpeedo.Game
                 if (materials[i] == oldMaterial)
                 {
                     materials[i] = newMaterial;
-                    Main.Log($"Replaced {materialType} material with '{newMaterial.name}' on {renderer.gameObject.name}");
                 }
             }
             renderer.sharedMaterials = materials;
@@ -146,13 +139,10 @@ namespace AnalogSpeedo.Game
 
             if (texture == null)
             {
-                Main.Error($"Texture '{textureName}' not found for {materialType} material on {gameObject.name}! " +
-                          $"Available textures (first 20): {string.Join(", ", allTextures.Select(t => t.name).Take(20))}");
                 return;
             }
 
             material.mainTexture = texture;
-            Main.Log($"Applied texture '{textureName}' to {materialType} material");
         }
     }
 }
