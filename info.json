@@ -1,10 +1,10 @@
 {
 	"Id": "AnalogSpeedo",
-	"Version": "1.0.0",
+	"Version": "1.0.1",
 	"DisplayName": "Analog Speedo",
 	"Author": "Fuggschen, BorING",
-	"HomePage": "",
-	"Repository": "",
+	"HomePage": "https://www.nexusmods.com/derailvalley/mods/1337",
+	"Repository": "https://raw.githubusercontent.com/Fuggschen/dv-analogspeedo/refs/heads/master/resources/repository.json",
 	"AssemblyName": "AnalogSpeedo.Game.dll",
 	"EntryMethod": "AnalogSpeedo.Game.Main.Load",
 	"Requirements": [

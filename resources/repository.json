@@ -5,6 +5,11 @@
               "Id": "AnalogSpeedo",
               "Version": "1.0.0",
               "DownloadUrl": "https://github.com/Fuggschen/AnalogSpeedo/releases/download/v1.0.0/AnalogSpeedo_1.0.0.zip"
+            },
+            {
+              "Id": "AnalogSpeedo",
+              "Version": "1.0.1",
+              "DownloadUrl": "https://github.com/Fuggschen/AnalogSpeedo/releases/download/v1.0.1/AnalogSpeedo_1.0.1.zip"
             }
           ]
 }
