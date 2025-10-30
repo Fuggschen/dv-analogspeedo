@@ -69,8 +69,17 @@ namespace AnalogSpeedo.Game
                 return;
             }
 
+            
             // Get current speed in km/h
-            float speedKMH = base.TryReadPort(STDSimPort.WheelSpeedKMH, out var speed) ? Mathf.Abs(speed) : 0f;
+            float speedKMH;
+            if (TryReadPort(STDSimPort.WheelSpeedKMH, out var speed))
+            {
+                speedKMH = Mathf.Abs(speed);
+            }
+            else
+            {
+                speedKMH = trainCar.GetAbsSpeed() * 3.6f;
+            }
 
             float targetAngle;
 
